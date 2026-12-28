@@ -184,7 +184,7 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Account.Workday_External_Id__c</field>
+        <field>Account.WorkdayId__c</field>
         <readable>true</readable>
     </fieldPermissions>
     <fieldPermissions>
