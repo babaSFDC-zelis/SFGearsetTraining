@@ -22,6 +22,10 @@
                 <behavior>Edit</behavior>
                 <field>Case_Context_Root_Cause__c</field>
             </layoutItems>
+            <layoutItems>
+                <behavior>Edit</behavior>
+                <field>Case_Context__c</field>
+            </layoutItems>
         </layoutColumns>
         <style>OneColumn</style>
     </layoutSections>
